@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MQ mart🫦 - Thịt chó Thu Giang🐕</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🛒 MQ-mart</div>
+    <div class="search-area">
+      <input id="searchInput" placeholder="Tìm sản phẩm..." />
+    </div>
+    <div class="cart-btn" id="openCartBtn">Giỏ hàng (<span id="cartCount">0</span>)</div>
+  </header>
+
+  <main>
+    <section id="products" class="products-grid"></section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" id="closeCartBtn">✕</button>
+      <h2>Giỏ hàng</h2>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <div>Tổng: <strong id="cartTotal">0đ</strong></div>
+        <button id="checkoutBtn" class="primary">Thanh toán</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal hidden">
+    <div class="modal-content small">
+      <button class="close" id="closeCheckoutBtn">✕</button>
+      <h2>Thanh toán (mô phỏng)</h2>
+      <form id="checkoutForm">
+        <label>Tên</label><input required name="name" />
+        <label>SĐT</label><input required name="phone" />
+        <label>Địa chỉ</label><input required name="address" />
+        <div style="text-align:center; margin-top:12px;">
+          <button type="submit" class="primary">Xác nhận đơn</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order success -->
+  <div id="orderSuccess" class="toast hidden">Đã tạo đơn hàng thành công!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
